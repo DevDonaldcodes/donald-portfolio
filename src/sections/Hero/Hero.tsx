@@ -1,5 +1,5 @@
 import "./Hero.css";
-import hero from "../../assets/donald.png";
+import donald from "../../assets/donald-optimized.webp";
 
 import { TypeAnimation } from "react-type-animation";
 import { motion } from "framer-motion";
@@ -138,7 +138,7 @@ export default function Hero() {
         <div className="hero-glow"></div>
 
         <motion.img
-          src={hero}
+          src={donald}
           alt="Dev Donald"
           className="hero-image"
           animate={{
